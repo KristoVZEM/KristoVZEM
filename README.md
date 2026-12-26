@@ -13,11 +13,12 @@ IT student focused on cybersecurity — learning the fundamentals from the groun
 
 ### [Mado](https://github.com/KristoVZEM/mado)
 
-A Windows desktop client for keeping a personal anime library: local watch history, two-way sync with AniList and playback through libmpv. Built with Tauri 2, Svelte 5 and Rust.
+An anime library client for Windows, Linux (beta) and Android (beta): local watch history, two-way sync with AniList, built-in playback and offline downloads on desktop. Built with Tauri 2, Svelte 5, Rust and Kotlin.
 
-- Network access limited to a closed list of hosts and a strict CSP.
-- Credentials kept in the Windows Credential Manager, never in files or logs.
-- Over 700 automated tests across TypeScript, Svelte components and Rust, run by CI on GitHub Actions.
+- Network access limited to a closed list of hosts, plus a strict CSP.
+- Credentials kept in the Windows Credential Manager, the Linux keyring or encrypted with the Android Keystore, never in logs.
+- Signed updates, and installers with a GitHub provenance attestation.
+- Over 1,100 automated tests across TypeScript, Svelte components and Rust, run by CI on GitHub Actions.
 
 ## Currently
 
